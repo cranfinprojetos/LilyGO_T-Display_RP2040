@@ -22,4 +22,4 @@ Material de estudo e configuração da placa **LilyGO T-Display RP2040** (RP2040
 
 ## Autor
 
-Davi Vieira da Silva (Cranfin) — Licenciatura em Computação, IFBA Santo Amaro · Equipe EngreBot · GIRAI/CompSamaro
+Davi Vieira da Silva (Cranfin) — Equipe EngreBot
